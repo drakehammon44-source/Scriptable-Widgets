@@ -1,4 +1,4 @@
-// DrakeWeather V3 — Scriptable weather widget (compact fit)
+// Weather V3 — Scriptable weather widget (compact fit)
 // V3 fixes V2 overflow: V2 was too tall for a Medium widget, so the top
 // (location) and bottom (hourly temps) got clipped, and HUMIDITY truncated.
 // V3 is tightened to fit Medium height, cards are wider/shorter, label is HUMID.
